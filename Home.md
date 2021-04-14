@@ -1,1 +1,1 @@
-Welcome to the LesliesWarehouse wiki!
+This is a wiki for the Leslie's Warehouse project, a small C# project that connects .net to AWS.
