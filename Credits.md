@@ -1,2 +1,2 @@
-Nathan Esplan: form design and original CSV logic.
-Brian Anderson: APIs, Design refinement, logic, and over design of program flow and data structure.
+<h6><a href="https://github.com/nwesplan">Nathan Esplan</a></h6>: form design and original CSV logic.<br>
+<h6><a href="https://github.com/JaclynFox">Brian Anderson</a></h6>: APIs, Design refinement, logic, and over design of program flow and data structure.<br>
